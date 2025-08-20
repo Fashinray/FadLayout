@@ -1,1 +1,3 @@
 # FadLayout
+
+                LAYOUT USING PROTECTED AND PUBLIC ROUTES
